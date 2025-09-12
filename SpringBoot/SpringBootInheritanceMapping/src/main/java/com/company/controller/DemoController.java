@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.company.dto.StudentDTO;
 import com.company.dto.Student_DTO;
+import com.company.dto.Teacher_DTO;
 import com.company.entity.Student;
 import com.company.entity.Teacher;
 import com.company.entity.base.Address;
@@ -113,6 +114,11 @@ public class DemoController {
 		{
               return studentService.allStudents_DTO();
 		}
-	
+		
+		@GetMapping("/teachers_dto")
+		public List<Teacher_DTO> Teacher_dto()
+		{
+			return studentService.allteachers_DTO();
+		}
 
 }

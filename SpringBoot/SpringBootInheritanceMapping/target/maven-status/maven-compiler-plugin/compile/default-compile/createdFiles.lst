@@ -1,0 +1,14 @@
+com\company\repo\TeacherRepo.class
+com\company\entity\Email.class
+com\company\entity\base\Person.class
+com\company\entity\Student.class
+com\company\dto\StudentDTO.class
+com\company\dto\Teacher_DTO.class
+com\company\controller\DemoController.class
+com\company\SpringBootInheritanceMappingApplication.class
+com\company\dto\Student_DTO.class
+com\company\service\StudentService.class
+com\company\repo\StudentRepo.class
+com\company\entity\base\Address.class
+com\company\entity\Teacher.class
+com\company\repo\PersonRepo.class
